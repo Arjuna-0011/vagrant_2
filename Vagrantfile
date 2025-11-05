@@ -24,6 +24,6 @@ Vagrant.configure("2") do |config|
     apt-get install -y apache2
     systemctl enable apache2
     systemctl start apache2
-    echo "<h1>Hello from Vagrant Ubuntu 22.04!</h1>" > /var/www/html/index.html
+    echo "<h1>Hello from Vagrant Ubuntu 22.04! Arjun 991754307</h1>" > /var/www/html/index.html
   SHELL
 end
